@@ -1,0 +1,8 @@
+.env
+/data/*
+!/data/.gitignore
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+__pycache__/
+*.py[cod]
