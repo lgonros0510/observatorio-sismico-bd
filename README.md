@@ -37,7 +37,7 @@ En otro ordenador con Docker Desktop y Git instalados:
 ```powershell
 git clone <URL-DE-TU-REPOSITORIO>
 Set-Location <NOMBRE-DE-TU-REPOSITORIO>
-.\setup.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1
 docker compose up --build -d
 ```
 
